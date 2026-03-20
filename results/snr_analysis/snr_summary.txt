@@ -1,0 +1,56 @@
+REPORTE DE EVALUACIÓN SNR
+==================================================
+
+Modelo evaluado: results/models/best_model.h5
+Dataset: /Users/felixsuarez/Downloads/RadComOta2.45GHz.hdf5
+Niveles SNR evaluados: 20
+
+ESTADÍSTICAS GENERALES
+------------------------------
+Accuracy promedio: 0.9593
+Accuracy AM promedio: 0.9664
+Accuracy máxima: 0.9756 (SNR: -10 dB)
+Accuracy mínima: 0.8800 (SNR: -20 dB)
+
+MEJOR RENDIMIENTO
+------------------------------
+SNR: -10 dB
+Accuracy: 0.9756
+AM Accuracy: 0.9756
+Precision: 0.9773
+Recall: 0.9756
+F1-Score: 0.9757
+Muestras: 450
+
+PEOR RENDIMIENTO
+------------------------------
+SNR: -20 dB
+Accuracy: 0.8800
+AM Accuracy: 0.9067
+Precision: 0.8751
+Recall: 0.8800
+F1-Score: 0.8744
+Muestras: 450
+
+RESULTADOS POR SNR
+------------------------------
+SNR -20 dB: Acc=0.8800, AM_Acc=0.9067, F1=0.8744, Samples=450
+SNR -18 dB: Acc=0.9511, AM_Acc=0.9533, F1=0.9510, Samples=450
+SNR -16 dB: Acc=0.9689, AM_Acc=0.9711, F1=0.9698, Samples=450
+SNR -14 dB: Acc=0.9733, AM_Acc=0.9756, F1=0.9737, Samples=450
+SNR -12 dB: Acc=0.9689, AM_Acc=0.9689, F1=0.9700, Samples=450
+SNR -10 dB: Acc=0.9756, AM_Acc=0.9756, F1=0.9757, Samples=450
+SNR  -8 dB: Acc=0.9756, AM_Acc=0.9778, F1=0.9760, Samples=450
+SNR  -6 dB: Acc=0.9711, AM_Acc=0.9822, F1=0.9715, Samples=450
+SNR  -4 dB: Acc=0.9644, AM_Acc=0.9689, F1=0.9649, Samples=450
+SNR  -2 dB: Acc=0.9578, AM_Acc=0.9667, F1=0.9589, Samples=450
+SNR   0 dB: Acc=0.9578, AM_Acc=0.9689, F1=0.9588, Samples=450
+SNR   2 dB: Acc=0.9644, AM_Acc=0.9733, F1=0.9646, Samples=450
+SNR   4 dB: Acc=0.9556, AM_Acc=0.9644, F1=0.9564, Samples=450
+SNR   6 dB: Acc=0.9600, AM_Acc=0.9733, F1=0.9605, Samples=450
+SNR   8 dB: Acc=0.9533, AM_Acc=0.9600, F1=0.9548, Samples=450
+SNR  10 dB: Acc=0.9711, AM_Acc=0.9778, F1=0.9717, Samples=450
+SNR  12 dB: Acc=0.9644, AM_Acc=0.9711, F1=0.9651, Samples=450
+SNR  14 dB: Acc=0.9667, AM_Acc=0.9689, F1=0.9671, Samples=450
+SNR  16 dB: Acc=0.9467, AM_Acc=0.9511, F1=0.9482, Samples=450
+SNR  18 dB: Acc=0.9600, AM_Acc=0.9733, F1=0.9606, Samples=450
